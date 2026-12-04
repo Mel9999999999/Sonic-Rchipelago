@@ -1,0 +1,16 @@
+# Exemple de configuration Archipelago pour Sonic R (partie solo ou multiworld).
+# A placer dans le dossier "Players" d'Archipelago, puis lancer "Generate" dans le Launcher.
+# Il faut au moins 13 checks (1 perso + 1 course au depart, le reste est a trouver).
+# TOUS les joueurs doivent avoir installe le meme sonic_r.apworld (version 0.7).
+name: Joueur1
+game: Sonic R
+
+Sonic R:
+  starting_character: sonic            # sonic, tails, knuckles, amy, dr_robotnik
+  starting_course: resort_island       # resort_island, radical_city, reactive_factory, regal_ruin
+  include_emeralds: true               # les 7 Chaos Emeralds (a gagner en finissant 1er la course ou elles sont)
+  include_character_unlocks: true      # gagner un duel (Metal Sonic...) est un check
+  coins_per_course: 0                  # jetons par course qui sont des checks (0 a 5, pas de jetons a Radiant Emerald)
+  include_race_wins: true              # finir 1er une course est un check (objectif : toutes les gagner)
+  race_per_character: false            # true = une victoire par perso et par course
+  include_ring_doors: false            # a activer une fois DOOR_COUNTS renseigne
