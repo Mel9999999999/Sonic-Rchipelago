@@ -1,0 +1,36 @@
+SonicRArchipelago 0.8 : Init
+langue=en randomizer=1
+hook installe : menu principal
+hook installe : choix du perso
+hook installe : choix de la course
+hook installe : entree de la course (duel)
+hook installe : porte a rings (A)
+hook installe : porte a rings (B)
+options du jeu
+demande : Metal Knuckles sur Resort Island
+persos : joueur=7 adversaires=9,5,6,8
+course 1 lancee
+course 1 : 2 porte(s) dont 2 a rings
+demande : Metal Knuckles sur Radical City
+persos : joueur=7 adversaires=9,5,6,8
+course 2 lancee
+course 2 : 3 porte(s) dont 3 a rings
+porte a rings ouverte : course 2, porte 2
+demande : Metal Knuckles sur Reactive Factory
+persos : joueur=7 adversaires=9,5,6,8
+course 3 lancee
+course 3 : 3 porte(s) dont 3 a rings
+demande : Metal Knuckles sur Regal Ruin
+persos : joueur=7 adversaires=9,5,6,8
+course 4 lancee
+course 4 : 2 porte(s) dont 2 a rings
+demande : Metal Knuckles sur Radiant Emerald
+persos : joueur=7 adversaires=9,5,6,8
+course 5 lancee
+course 5 : 2 porte(s) dont 2 a rings
+porte a rings ouverte : course 5, porte 2
+porte a rings ouverte : course 5, porte 1
+course 5 : 2 porte(s) dont 2 a rings
+porte a rings ouverte : course 5, porte 2
+porte a rings ouverte : course 5, porte 1
+course 1 : 2 porte(s) dont 2 a rings
