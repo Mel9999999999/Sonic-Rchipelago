@@ -1,0 +1,12 @@
+Compiler la DLL avec GitHub (gratuit, rien a installer)
+
+1. Cree un compte sur github.com, puis un nouveau depot (bouton "New"), public ou prive.
+2. Dans le depot : "Add file" > "Upload files", glisse SonicRArchipelago.cpp et mod.ini, valide ("Commit").
+3. Cree le fichier du workflow : "Add file" > "Create new file", dans le nom tape exactement
+       .github/workflows/build.yml
+   (les "/" creent les dossiers), colle le contenu du fichier build.yml fourni, puis "Commit".
+4. Onglet "Actions" : la compilation demarre toute seule (sinon "build" > "Run workflow").
+5. Quand la pastille est verte : clique sur la compilation, section "Artifacts", telecharge "SonicRArchipelago".
+6. Dezippe-le dans   <dossier Sonic R>\mods\SonicRArchipelago\   (il contient la DLL et mod.ini).
+7. Mod Manager : coche "Sonic R Archipelago" puis "Save & Play" (jeu en mode fenetre).
+Si la compilation est rouge, copie-moi le message d'erreur.
